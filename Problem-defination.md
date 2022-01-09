@@ -1,4 +1,4 @@
 
-|SL.NO.|QUESTION|ANSWER|OBJECTIVE|FUNCTION|CONSTRAINT|
-|------|--------|------|---------|--------|----------|
+|SL.NO.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
+|------|---------|-------|---------|--------|----------|
 |1|
