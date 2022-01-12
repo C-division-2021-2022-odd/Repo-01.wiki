@@ -23,7 +23,7 @@
 |15|Where the design can be used?|For domestic purpose|-----|
 |16|What extra ability are required in the machine?|Stability & Gripping|Function|
 
-    # 2.2 Identifying client's objectives**
+   ## #  # 2.2 Identifying client's objectives
 
    
 |sl.no.|Objective|
@@ -35,7 +35,7 @@
 |5| It should be wirelessy controlled |
 |6| It should be used for domestic purpose only |
 
-    # 2.3 Identifying client's constraints**|
+    ## # 2.3 Identifying client's constraints
 
 |Sl.no|Constaint|
 |-----|---------|
@@ -46,7 +46,7 @@
 |5| It's capacity to carry load must be 2 kg |
 |6| It's minimum capacity must be 100 grams |
 
-   #  2.4 Identifying client's function**|
+  ##  #  2.4 Identifying client's function
  
 |Sl.no| Functions |
 |1| It should provide starting alert |
