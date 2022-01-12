@@ -35,7 +35,7 @@
 |5| It should be wirelessy controlled |
 |6| It should be used for domestic purpose only |
 
-    ## # 2.3 Identifying client's constraints
+    ## 2.3 Identifying client's constraints
 
 |Sl.no|Constaint|
 |-----|---------|
