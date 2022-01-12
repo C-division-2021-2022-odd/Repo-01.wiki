@@ -23,7 +23,7 @@
 |15|Where the design can be used?|For domestic purpose|-----|
 |16|What extra ability are required in the machine?|Stability & Gripping|Function|
 
-    # # # 2.2 Identifying client's objectives
+   # #  2.2 Identifying client's objectives
 
    
 |sl.no.|Objective|
