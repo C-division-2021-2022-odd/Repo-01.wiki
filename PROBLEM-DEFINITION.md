@@ -46,8 +46,8 @@
 |5| It's capacity to carry load must be 2 kg |
 |6| It's minimum capacity must be 100 grams |
 
-    # 2.4 Identifying client's function
- 
+     # 2.4 Identifying client's function
+  
 |Sl.no| Functions |
 |-----|-----------|
 |1| It should provide starting alert |
