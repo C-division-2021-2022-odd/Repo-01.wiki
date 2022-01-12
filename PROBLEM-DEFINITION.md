@@ -49,6 +49,7 @@
     2.4 Identifying client's function
  
 |Sl.no| Functions |
+|-----|-----------|
 |1| It should provide starting alert |
 |2| It should provide finishing alert |
 |3| It must have stabilized grip |
