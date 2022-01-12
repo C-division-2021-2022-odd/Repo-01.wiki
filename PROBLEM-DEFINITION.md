@@ -32,6 +32,9 @@
 |5| It should be wirelessy controlled |
 |6| It should be used for domestic purpose only |
 
+  ## Problem defination 2.2 :- 
+   The designed model should be portable, semiautomatic and used for domestic and indrustial purpose only. it's energy source must be battery/electricity.it should be wirelessly controlled and has to be aesthetically pleasing.
+
 
    # 2.3 Identifying client's constraints
 
@@ -43,6 +46,9 @@
 |4| It must work atleast for 1 hour |
 |5| It's capacity to carry load must be 2 kg |
 |6| It's minimum capacity must be 100 grams |
+
+  Problem defination 2.3 :- 
+      pending ......
 
    #   ## **2.4 Identifying client's function**
   
