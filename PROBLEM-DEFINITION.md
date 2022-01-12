@@ -24,24 +24,37 @@
 |16|What extra ability are required in the machine?|Stability & Gripping|Function|
 
  |**2.2 Identifying clients objectives**| 
+
    
 |sl.no.|Objective|
 |------|---------|
 |1| It should be portable |
+|2| It should be semiautomatic |
+|3| It should run on battery/electricity |
+|4| It should be aesthetically pleasing |
+|5| It should be wirelessy controlled |
+|6| It should be used for domestic purpose only |
+
+ |**2.3 Identifying client's constraints**|
+
+|Sl.no|Constaint|
+|-----|---------|
+|1| The budget must be within Rs.5000 |
+|2| The dimension must be 1*2*1 feet |
+|3| the machine weight must be within 5kg |
+|4| It must work atleast for 1 hour |
+|5| It's capacity to carry load must be 2 kg |
+|6| It's minimum capacity must be 100 grams |
+
+  |**2.4 Identifying client's function**|
  
- 
+|Sl.no| Functions |
+|1| It should provide starting alert |
+|2| It should provide finishing alert |
+|3| It must have stabilized grip |
+|4| The arm must rotate in 360 degree |
 
-
-
-
-
-
-
-
-
-
-
-
+ ## # # ### ## # # **Problem definition **
 
 
 PROBLEM DEFINITION 
